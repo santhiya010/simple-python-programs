@@ -1,0 +1,6 @@
+a=[10,3,499,54,782]
+maximum=0
+for i in a:
+   if i>maximum:
+      maximum=i
+print(maximum)

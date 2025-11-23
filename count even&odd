@@ -1,0 +1,12 @@
+a=[10,8,29,41,31,96,78]
+odd=[]
+even=[]
+for i in a:
+   if i%2==0:
+      odd.append(i)
+   else:
+      even.append(i)
+print(odd)
+print(len(odd))
+print(even)
+print(len(even))      
